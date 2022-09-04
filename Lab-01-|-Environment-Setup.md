@@ -1,0 +1,3 @@
+This lab reacquainted me with the Champlain online VM system, using two VMs on the cyber.local vcenter network, wks01 and fw01. In fw01, I configured a firewall from pfSense. I had to make sure that I had the WAN network adapter and LAN network adapter cabled in the settings of fw01 before doing anything. Further in fw01, I assigned interfaces and IPs to match how they are configured in VMware. I set the interface IP addresses and setup the pfSense firewall in wks01. By the end, I had successfully routed my VMs with WAN and LAN. 
+
+After fw01 had been assigned the correct interfaces and IPs I was successfully connected to the pfSense firewall setup on wks01. 
