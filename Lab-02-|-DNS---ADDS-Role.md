@@ -14,6 +14,9 @@ I configured the server, made a domain admin named kevin.local, rebooted and now
 
 I added my other two VMs, fw01 and wks01, into the active directory and I can now ping them with domain name or IP. By the end, I had configured my DNS and ADDS with all my VMs in it. 
 
+The biggest problem I ran into this lab was that I had set the wrong DNS address to my adapter, so I couldn't add my workstation VM to the directory. 
+After troubleshooting on the internet with many articles dancing around the issue, a classmate elucidated the problem to me. 
+
 Terms I had to lookup:
 
 Forest - The domain forest is sort of the overarching container of all computers, users, domains and IPs in the directory. When I talk about how it is hard to grasp concepts just through lecture videos and lectures, this is what I mean. I wouldn't really be able to understand what a domain forest is if I was just told the definition, but since I have everything I did in this lab to connect the dots, it makes complete sense. 
@@ -23,6 +26,8 @@ I think this image also helped me understand it too.
 ![image](https://user-images.githubusercontent.com/90580134/189730359-18a36e16-fe71-4762-a26b-0df227c0d2e3.png)
 
 (image source via link: https://study.com/academy/lesson/forests-in-windows-server-active-directory-definition-purpose.html)
+
+nslookup command - I knew what this command does but I wanted to know exactly how it worked. It is the best command for troubleshooting DNS issues and if it was my go to for the problem I described earlier with the DNS address, I would have saved myself hours. 
 
 
 
