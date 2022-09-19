@@ -30,3 +30,4 @@ Familiarizing myself with text editors. The first, [Vim](https://docs.rackspace.
 [CAT](https://www.geeksforgeeks.org/cat-command-in-linux-with-examples/) command -output file data 
 
 [grep](https://www.geeksforgeeks.org/grep-command-in-unixlinux/) command - search a file for a particular word or pattern of letters. For example search a file with names for  the name 'Kevin'.
+
