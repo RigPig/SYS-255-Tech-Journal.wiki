@@ -13,3 +13,20 @@ This labs instructions were straightforward themselves, but it was nice learning
 [PWD ](https://www.geeksforgeeks.org/pwd-command-in-linux-with-examples/) - prints the directory I am currently in
 
 [CD](https://www.geeksforgeeks.org/cd-command-in-linux-with-examples/#:~:text=cd%20command%20in%20linux%20known,to%20change%20current%20working%20directory.&text=In%20the%20above%20example%2C%20we,by%20using%20cd%20Documents%20command.) - navigating directories 
+[ls](https://www.tecmint.com/15-basic-ls-command-examples-in-linux/ ) command and all the different ways it can be used, like ls -l, ls -a, etc. 
+
+the '~' being a quick way to get to my home directory.
+
+Familiarizing myself with common directories. 
+Root - Every directory stored on the system is stored in the root directory as well as all files. 
+Bin - Subdirectory in root that contains all executable programs and files 
+Boot - Contains all files needed for the loading the operating system
+Home - the home directory for users on the system
+ 
+[CP ](https://www.geeksforgeeks.org/cp-command-linux-examples/) command for copying files. 
+
+Familiarizing myself with text editors. The first, [Vim](https://docs.rackspace.com/support/how-to/command-line-text-editors-in-linux/) and the second [Nano](https://docs.rackspace.com/support/how-to/command-line-text-editors-in-linux/).
+
+[CAT](https://www.geeksforgeeks.org/cat-command-in-linux-with-examples/) command -output file data 
+
+[grep](https://www.geeksforgeeks.org/grep-command-in-unixlinux/) command - search a file for a particular word or pattern of letters. For example search a file with names for  the name 'Kevin'.
