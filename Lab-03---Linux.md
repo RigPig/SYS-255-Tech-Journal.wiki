@@ -12,4 +12,4 @@ This labs instructions were straightforward themselves, but it was nice learning
 
 [PWD ](https://www.geeksforgeeks.org/pwd-command-in-linux-with-examples/) - prints the directory I am currently in
 
-[https://www.geeksforgeeks.org/cd-command-in-linux-with-examples/#:~:text=cd%20command%20in%20linux%20known,to%20change%20current%20working%20directory.&text=In%20the%20above%20example%2C%20we,by%20using%20cd%20Documents%20command.](CD ) - navigating directories 
+[CD](https://www.geeksforgeeks.org/cd-command-in-linux-with-examples/#:~:text=cd%20command%20in%20linux%20known,to%20change%20current%20working%20directory.&text=In%20the%20above%20example%2C%20we,by%20using%20cd%20Documents%20command.) - navigating directories 
