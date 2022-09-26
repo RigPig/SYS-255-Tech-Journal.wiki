@@ -1,0 +1,3 @@
+Protecting SSH is important. It is the primary, safest way to remotely access Linux systems. In my dchp server, I changed the permissions of the SSH file so that no one could log into root remotely. 
+
+I navigated to /etc/ssh/sshd_config, used vi to edit the file and switched off 'PermitRootLogin'. This will be a must in my cybersecurity career as I build environments and protect them from outside sources, so it will be a good thing to save this page. 
