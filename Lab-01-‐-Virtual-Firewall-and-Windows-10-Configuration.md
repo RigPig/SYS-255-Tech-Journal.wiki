@@ -6,7 +6,7 @@ Laid the foundation for future labs and environment changes by configuring a vir
 
 - assigned IP addresses to the WAN and LAN interfaces
 
--set the WAN gateway and ensured wks01 was correctly configured on the LAN segment with a proper hostname
+- set the WAN gateway and ensured wks01 was correctly configured on the LAN segment with a proper hostname
 
 - set up a local admin account on wks01 for future use
 
