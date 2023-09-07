@@ -2,10 +2,14 @@ Laid the foundation for future labs and environment changes by configuring a vir
 
 1. Setting up PfSense
 
-I configured the two network adapters for fw01, the WAN and LAN
-I assigned IP addresses to the WAN and LAN interfaces
-I set the WAN gateway and ensured wks01 was correctly configured on the LAN segment with a proper hostname
-I set up a local admin account on wks01 for future use
+- configured the two network adapters for fw01, the WAN and LAN
+
+- assigned IP addresses to the WAN and LAN interfaces
+
+-set the WAN gateway and ensured wks01 was correctly configured on the LAN segment with a proper hostname
+
+- set up a local admin account on wks01 for future use
 
 2. PfSense GUI config
-I setup the PfSense firewall so wks01 could access the internet
+
+- setup the PfSense firewall so wks01 could access the internet
