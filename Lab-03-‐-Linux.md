@@ -1,6 +1,7 @@
  Added dhcp01 to the LAN segment, took snapshot and powered up CentOS
 
-![image](https://github.com/RigPig/SYS-255-Tech-Journal/assets/90580134/7ffed22c-ea50-43fc-90ab-593223185c62)
+![image](https://github.com/RigPig/SYS-255-Tech-Journal/assets/90580134/7fc44685-018c-4dd8-b080-30b502f45c20)
+
 
 
 Used nmtui to add IP, Gateway, pointed it towards the DNS server I set up last lab, pointed it towards my domain and changed the hostname
