@@ -9,3 +9,4 @@ usermod -aG wheel kevin
 -aG is adding user to a group without removing it from any other groups 'a' and providing a new group for the user '-G'
 'wheel' is the group name that the user is being added into. "wheel' grands superuser privs. 
 - After I am networked I login to my privileged user and ping the systems in my network
+![image](https://github.com/RigPig/SYS-255-Tech-Journal/assets/90580134/54004c40-eece-406d-88ce-4a5a12190105)
