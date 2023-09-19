@@ -2,6 +2,7 @@
 
 ![image](https://github.com/RigPig/SYS-255-Tech-Journal/assets/90580134/20d39bb0-e1c6-4dd0-8a47-72d9b0209fe5)
 
+
 Used nmtui to add IP, Gateway, pointed it towards the DNS server I set up last lab, pointed it towards my domain and changed the hostname
 created a user under my name and gave superuser privileges with the command:
 usermod -aG wheel kevin 
