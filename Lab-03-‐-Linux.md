@@ -1,5 +1,4 @@
- Added dhcp01 to the LAN segment, took snapshot and powered up CentOS
-
+ in this lab I added dhcp01 to the LAN segment, networked dhcp01, added to the DNS manager on ad01.
 ![image](https://github.com/RigPig/SYS-255-Tech-Journal/assets/90580134/7fc44685-018c-4dd8-b080-30b502f45c20)
 
 
