@@ -13,3 +13,9 @@ A "local path to a share" typically refers to a file or folder location on the l
 
 It points to a directory or file that resides on the same computer where the share is hosted. So this is the path on the FS01 server core.
 A "remote path" refers to a file or folder location on a different computer or server that is accessible over a network. The path that Alice will use from her windows workstation. 
+
+I  mapped the \\fs01-kevin\Sales share to a remote S: drive that only Alice in the Users-Sales group can access. 
+![image](https://github.com/RigPig/SYS-255-Tech-Journal/assets/90580134/6fc8763f-ee96-4e77-bf71-f92c2941c863)
+![image](https://github.com/RigPig/SYS-255-Tech-Journal/assets/90580134/90191ce2-2ea0-4932-b22e-1cc3264be041)
+![image](https://github.com/RigPig/SYS-255-Tech-Journal/assets/90580134/f31cfc77-cbbd-440f-890b-d2523c310338)
+
