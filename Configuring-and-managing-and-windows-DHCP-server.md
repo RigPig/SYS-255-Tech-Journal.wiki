@@ -4,6 +4,7 @@
 ### ## # Troubleshooting issue: DHCP tool not showing up
 ![image](https://github.com/RigPig/SYS-255-Tech-Journal/assets/90580134/d597ed48-f864-461b-a6cb-280b3054b787)
 After installing the DHCP server in the server manager, there is no DHCP tool to let me set the scope of IPs. My workaround is going into the server itself and using powershell commands  to set the scopes. 
+
 Setting the range of IPs:
 ![image](https://github.com/RigPig/SYS-255-Tech-Journal/assets/90580134/32e09162-1f49-4664-9dea-cc7390fabd82)
 Setting the DNS:
