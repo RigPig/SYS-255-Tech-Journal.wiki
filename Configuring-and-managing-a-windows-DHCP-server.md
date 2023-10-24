@@ -19,4 +19,5 @@ I am reviewing my DHCP server install and I see I did not install the DHCP remot
 ![image](https://github.com/RigPig/SYS-255-Tech-Journal/assets/90580134/d9d1ae39-39e1-4d02-9fad-8b9b917629df)
 
 Interesting, the DHCP tools are still not appearing. The DHCP server itself is working, but I have no remote management power right now. 
+
 I have checked for any group policies that could be blocking the tool, and reinstalled the DHCP tools. I am going to take a break and do a full reinstall of the server soon.
