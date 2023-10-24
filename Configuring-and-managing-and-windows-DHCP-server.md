@@ -1,7 +1,7 @@
-I am going to configure my windows server core server, which I recently configured to work as a remote file sharing server, to also be the DHCP server for the devices in my domain.
+## # I am going to configure my windows server core server, which I recently configured to work as a remote file sharing server, to also be the DHCP server for the devices in my domain.
 * In the Server Manager on my domain controller, I installed DHCP to FS01-kevin 
 ![image](https://github.com/RigPig/SYS-255-Tech-Journal/assets/90580134/780df826-1ffb-43f2-bded-85097d7a5a95)
-# Troubleshooting issue: DHCP tool not showing up
+### ## # Troubleshooting issue: DHCP tool not showing up
 ![image](https://github.com/RigPig/SYS-255-Tech-Journal/assets/90580134/d597ed48-f864-461b-a6cb-280b3054b787)
 After installing the DHCP server in the server manager, there is no DHCP tool to let me set the scope of IPs. My workaround is going into the server itself and using powershell commands  to set the scopes. 
 Setting the range of IPs:
