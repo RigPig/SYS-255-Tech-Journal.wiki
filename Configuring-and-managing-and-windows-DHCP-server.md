@@ -13,3 +13,5 @@ Setting the default gateway:
 ![image](https://github.com/RigPig/SYS-255-Tech-Journal/assets/90580134/2e0d641b-1259-4a1f-937f-d95df1988784)
 Going back to my workstation VM, I release and renew and I am now getting all my network info from my new DHCP server
 ![image](https://github.com/RigPig/SYS-255-Tech-Journal/assets/90580134/932a3250-efdb-4f31-a974-f1963ff1c1c5)
+
+I am reviewing my DHCP server install and I see I did not install the DHCP remote management tools. Maybe this could be the answer to my initial problem, as only being able to use power shell for future use of my server could be strenuous and a waste of time. 
