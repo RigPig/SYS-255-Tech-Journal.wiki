@@ -17,5 +17,5 @@ Going back to my workstation VM, I release and renew and I am now getting all my
 I am reviewing my DHCP server install and I see I did not install the DHCP remote management tools. Maybe this could be the answer to my initial problem, as only being able to use power shell for future use of my server could be strenuous and a waste of time. 
 
 ![image](https://github.com/RigPig/SYS-255-Tech-Journal/assets/90580134/d9d1ae39-39e1-4d02-9fad-8b9b917629df)
-
+Interesting, the DHCP tools are still not appearing. The DHCP server itself is working, but I have no remote management power right now. 
 
