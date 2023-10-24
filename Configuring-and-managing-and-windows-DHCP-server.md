@@ -15,3 +15,6 @@ Going back to my workstation VM, I release and renew and I am now getting all my
 ![image](https://github.com/RigPig/SYS-255-Tech-Journal/assets/90580134/932a3250-efdb-4f31-a974-f1963ff1c1c5)
 
 I am reviewing my DHCP server install and I see I did not install the DHCP remote management tools. Maybe this could be the answer to my initial problem, as only being able to use power shell for future use of my server could be strenuous and a waste of time. 
+![image](https://github.com/RigPig/SYS-255-Tech-Journal/assets/90580134/d9d1ae39-39e1-4d02-9fad-8b9b917629df)
+
+
